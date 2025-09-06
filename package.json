@@ -1,0 +1,28 @@
+{
+  "name": "sample-website",
+  "version": "1.0.0",
+  "description": "A generic sample website with no interesting information",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "sample",
+    "website",
+    "html",
+    "css",
+    "javascript",
+    "demo"
+  ],
+  "author": "Sample Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sample/sample-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sample/sample-website/issues"
+  },
+  "homepage": "https://github.com/sample/sample-website#readme"
+}
