@@ -1,4 +1,4 @@
-# Sample Website
+# just_another_repo
 
 A generic sample website with no interesting information, created for demonstration purposes.
 
